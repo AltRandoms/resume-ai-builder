@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="400" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="600" fill="#1f2328">How it works (everything runs locally on CPU)</text>
+
+  <!-- row 1: ingest -->
+  <g text-anchor="middle">
+    <rect x="30" y="70" width="150" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="105" y="100" font-size="14" font-weight="600" fill="#1f2328">Resume upload</text>
+    <text x="105" y="120" font-size="12" fill="#57606a">PDF or image</text>
+
+    <rect x="220" y="70" width="170" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+    <text x="305" y="98" font-size="14" font-weight="600" fill="#0a3069">Text extraction</text>
+    <text x="305" y="118" font-size="12" fill="#0a3069">PyMuPDF, Tesseract OCR</text>
+    <text x="305" y="132" font-size="11" fill="#0a3069">for scanned pages</text>
+
+    <rect x="430" y="70" width="190" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c"/>
+    <text x="525" y="98" font-size="14" font-weight="600" fill="#7d4e00">Quick checks</text>
+    <text x="525" y="118" font-size="12" fill="#7d4e00">sections, industry, skills,</text>
+    <text x="525" y="132" font-size="12" fill="#7d4e00">ATS score (rule-based)</text>
+
+    <rect x="660" y="70" width="210" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+    <text x="765" y="98" font-size="14" font-weight="600" fill="#0a3069">Vector index</text>
+    <text x="765" y="118" font-size="12" fill="#0a3069">512-token chunks,</text>
+    <text x="765" y="132" font-size="12" fill="#0a3069">bge-small embeddings</text>
+  </g>
+
+  <!-- row 2: query -->
+  <g text-anchor="middle">
+    <rect x="660" y="200" width="210" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+    <text x="765" y="228" font-size="14" font-weight="600" fill="#0a3069">Retrieve</text>
+    <text x="765" y="248" font-size="12" fill="#0a3069">top 4 relevant chunks</text>
+
+    <rect x="400" y="200" width="220" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+    <text x="510" y="228" font-size="14" font-weight="600" fill="#116329">Mistral 7B Instruct</text>
+    <text x="510" y="248" font-size="12" fill="#116329">llama.cpp, 4-bit, CPU only</text>
+
+    <rect x="30" y="185" width="330" height="190" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="195" y="210" font-size="14" font-weight="600" fill="#1f2328">Gradio app tabs</text>
+    <g font-size="12" fill="#57606a">
+      <text x="195" y="238">Upload &amp; Analyze: strengths, weaknesses,</text>
+      <text x="195" y="254">ATS fixes, best-fit industries</text>
+      <text x="195" y="282">Chat &amp; Improve: ask about your resume</text>
+      <text x="195" y="310">Job Application Helper: job fit,</text>
+      <text x="195" y="326">cover letter</text>
+      <text x="195" y="354">Mock Interview: questions + feedback</text>
+    </g>
+  </g>
+
+  <g stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="180" y1="105" x2="218" y2="105"/>
+    <line x1="390" y1="105" x2="428" y2="105"/>
+    <line x1="620" y1="105" x2="658" y2="105"/>
+    <line x1="765" y1="140" x2="765" y2="198"/>
+    <line x1="660" y1="235" x2="622" y2="235"/>
+    <line x1="400" y1="235" x2="362" y2="235"/>
+    <path d="M525 140 L525 165 L195 165 L195 183"/>
+  </g>
+  <text x="370" y="160" font-size="11" fill="#57606a">scores shown right away</text>
+</svg>

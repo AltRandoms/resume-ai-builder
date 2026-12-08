@@ -1,0 +1,11 @@
+# Install llama-cpp-python first (see README) so you get a prebuilt CPU wheel.
+llama-cpp-python
+gradio>=4.44,<6          # app uses the "tuples" chat format, removed in Gradio 6
+pymupdf
+pytesseract
+Pillow
+sentence-transformers
+huggingface_hub
+llama-index
+llama-index-llms-llama-cpp
+llama-index-embeddings-huggingface

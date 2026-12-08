@@ -1,0 +1,23 @@
+# Model files (several GB, download with download_model.py)
+models/
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Gradio / notebooks
+.gradio/
+flagged/
+.ipynb_checkpoints/
+
+# Your own resumes and job descriptions
+*.pdf
+samples/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
