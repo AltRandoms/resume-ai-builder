@@ -2,9 +2,9 @@
 
 An AI career assistant that reviews your resume, checks how well you fit a job, writes a cover letter and runs mock interviews. It runs entirely on CPU, with no GPU and no paid API.
 
+![Resume Interface](docs/media/resume_interface.png)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AltRandoms/resume-ai-builder/blob/main/notebooks/colab_quickstart.ipynb)
 
-<!-- ![Demo](docs/media/demo.gif) -->
 
 ## Overview
 - **Upload & Analyze**: upload a PDF or image resume. Scanned pages are read with OCR. You get an instant ATS score and section check, plus AI reviews of strengths, weaknesses, ATS fixes and best-fit industries.
